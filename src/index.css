@@ -1,0 +1,203 @@
+@import "tailwindcss";
+
+/* ============================================
+   BASE STYLES - BBVA Design System
+   ============================================ */
+
+body {
+  background-color: #FFFFFF;
+  color: #072146;
+  font-family: "Benton Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  @apply text-base leading-normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ============================================
+   TYPOGRAPHY STYLES - BBVA Design System
+   ============================================ */
+
+h1 {
+  @apply text-6xl font-bold leading-tight tracking-tight;
+  color: #072146;
+}
+
+h2 {
+  @apply text-5xl font-bold leading-tight tracking-tight;
+  color: #072146;
+}
+
+h3 {
+  @apply text-4xl font-semibold;
+  color: #072146;
+  line-height: 1.3;
+}
+
+h4 {
+  @apply text-2xl font-semibold;
+  color: #072146;
+  line-height: 1.4;
+}
+
+h5 {
+  @apply text-xl font-semibold;
+  color: #072146;
+  line-height: 1.4;
+}
+
+h6 {
+  @apply text-lg font-semibold leading-normal;
+  color: #072146;
+}
+
+/* ============================================
+   UTILITY CLASSES - BBVA Components
+   ============================================ */
+
+/* Button Styles */
+.btn-primary {
+  background-color: #0033A0;
+  color: #FFFFFF;
+  @apply text-base font-semibold tracking-wide;
+  @apply px-6 py-3;
+  border-radius: 8px;
+  @apply min-h-[48px] min-w-[120px];
+  @apply transition-all duration-200;
+  transition-timing-function: cubic-bezier(0.25, 0.1, 0.25, 1);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: #001C3D;
+  @apply shadow-md;
+}
+
+.btn-primary:disabled {
+  @apply opacity-50 cursor-not-allowed;
+}
+
+.btn-secondary {
+  background-color: #FFFFFF;
+  color: #0033A0;
+  border: 1px solid #0033A0;
+  @apply text-base font-semibold tracking-wide;
+  @apply px-6 py-3;
+  border-radius: 8px;
+  @apply min-h-[48px] min-w-[120px];
+  @apply transition-all duration-200;
+  transition-timing-function: cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: #F4F4F4;
+}
+
+.btn-secondary:disabled {
+  @apply opacity-50 cursor-not-allowed;
+}
+
+.btn-ghost {
+  @apply bg-transparent;
+  color: #072146;
+  @apply text-base font-semibold;
+  @apply px-6 py-3;
+  border-radius: 8px;
+  @apply transition-all duration-200;
+  transition-timing-function: cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+.btn-ghost:hover:not(:disabled) {
+  background-color: #F4F4F4;
+}
+
+/* Input Styles */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="tel"],
+input[type="date"],
+textarea,
+select {
+  background-color: #FFFFFF;
+  border: 1px solid #D3D3D3;
+  color: #072146;
+  @apply text-base px-4 py-3;
+  border-radius: 8px;
+  @apply min-h-[48px];
+  @apply transition-all duration-200;
+  transition-timing-function: cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #999999;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  @apply outline-none;
+  border-color: #0033A0;
+  box-shadow: 0 0 0 3px rgba(0, 51, 160, 0.1);
+}
+
+input:invalid,
+textarea:invalid {
+  border-color: #F44336;
+}
+
+/* Card Styles */
+.card {
+  background-color: #FFFFFF;
+  @apply rounded-md p-6;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Badge Styles */
+.badge {
+  @apply inline-flex items-center px-3 py-1 rounded-full;
+  @apply text-sm font-medium leading-normal;
+}
+
+/* Link Styles */
+a {
+  color: #0033A0;
+  @apply underline text-base font-normal leading-normal;
+  @apply transition-colors duration-200;
+  transition-timing-function: cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+a:hover {
+  color: #1552A0;
+}
+
+/* Scrollbar Styles */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #F4F4F4;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-400;
+}
+
+/* Focus Styles */
+*:focus-visible {
+  @apply outline-none ring-2 ring-offset-2;
+  --tw-ring-color: #0033A0;
+}
+
+/* Selection Styles */
+::selection {
+  background-color: #CCE1F1;
+  color: #001530;
+}
